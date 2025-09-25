@@ -1,0 +1,16 @@
+{
+  "version": "b1.0.0",
+  "scaling": {
+    "likes_p95": 4750.0,
+    "shares_p95": 1901.0,
+    "age_p95": 8327.165055555555
+  },
+  "rules": {
+    "viral_alone": true
+  },
+  "weights": {
+    "interest": 0.6,
+    "cosine": 0.4
+  },
+  "cohorts": []
+}
