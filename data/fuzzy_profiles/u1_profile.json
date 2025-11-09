@@ -1,0 +1,310 @@
+{
+  "user_id": "u1",
+  "created_at": "2025-11-09T13:59:51.797145",
+  "avg_interest": 0.254,
+  "epochs": 10,
+  "last_epoch_reward": 0.222,
+  "stability": 0.405,
+  "history": [
+    {
+      "title": "VIT Vellore Classroom | Morning schedule | VIT | #shorts",
+      "query": "vit",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.819380"
+    },
+    {
+      "title": "NO BREAK (Official Music Video) Saabi Bhinder | CHEETAH | New Punjabi Song 2024  Latest Punjabi Song",
+      "query": "break",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.819505"
+    },
+    {
+      "title": "Please Help Zoey Break the Breaking Board!",
+      "query": "break",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.819641"
+    },
+    {
+      "title": "Girls &amp; their Mood Swings | Take A Break",
+      "query": "break",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.819780"
+    },
+    {
+      "title": "Girls &amp; their Mood Swings | Take A Break",
+      "query": "break",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.819899"
+    },
+    {
+      "title": "Break",
+      "query": "break",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.820004"
+    },
+    {
+      "title": "Break",
+      "query": "break",
+      "fuzzy_score": 0.377,
+      "timestamp": "2025-11-09T13:59:51.820107"
+    },
+    {
+      "title": "Women Peak Content \ud83d\ude01 | #shorts | Shorts Break",
+      "query": "break",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.820211"
+    },
+    {
+      "title": "Women Peak Content \ud83d\ude01 | #shorts | Shorts Break",
+      "query": "break",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.820312"
+    },
+    {
+      "title": "Women Peak Content \ud83d\ude01 | #shorts | Shorts Break",
+      "query": "break",
+      "fuzzy_score": 0.468,
+      "timestamp": "2025-11-09T13:59:51.820410"
+    },
+    {
+      "title": "One Hitting Every Boss In Survival Minecraft! (Hindi)",
+      "query": "break",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.820507"
+    },
+    {
+      "title": "Women in Washroom \ud83d\ude02 | Take A Break",
+      "query": "break",
+      "fuzzy_score": 0.209,
+      "timestamp": "2025-11-09T13:59:51.820605"
+    },
+    {
+      "title": "\ud83d\udfea KPop Brain Break Party \ud83d\udfea K-Pop Demon Hunters \ud83d\udfea Brain Breaks for Kids \ud83d\udfea Danny Go Inspired",
+      "query": "break",
+      "fuzzy_score": 0.818,
+      "timestamp": "2025-11-09T13:59:51.820702"
+    },
+    {
+      "title": "Two Introverts on Date \ud83d\ude02 | Bf aur Gf | #shorts | Shorts Break",
+      "query": "break",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.820801"
+    },
+    {
+      "title": "Two Introverts on Date \ud83d\ude02 | Bf aur Gf | #shorts | Shorts Break",
+      "query": "break",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.820898"
+    },
+    {
+      "title": "Two Introverts on Date \ud83d\ude02 | Bf aur Gf | #shorts | Shorts Break",
+      "query": "break",
+      "fuzzy_score": 0.5,
+      "timestamp": "2025-11-09T13:59:51.820996"
+    },
+    {
+      "title": "Me VS  my Friend | At Lunch Break \ud83d\ude02 School Life #shorts #comedy #funny #ashortaday #friends #school",
+      "query": "break",
+      "fuzzy_score": 0.257,
+      "timestamp": "2025-11-09T13:59:51.821093"
+    },
+    {
+      "title": "VIT Vellore Classroom | Morning schedule | VIT | #shorts",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.823297"
+    },
+    {
+      "title": "Vellore Fort | Traditional | Behind the shoot ..@KaraiVisualPhotography",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.823401"
+    },
+    {
+      "title": "#youtube #shorts",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.823499"
+    },
+    {
+      "title": "Is VIT Vellore worth the Money Spent?",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.823595"
+    },
+    {
+      "title": "The End \ud83d\ude02\ud83d\ude02 |Indian family #shorts #indian #chotabhai #school",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.823692"
+    },
+    {
+      "title": "VIT Vellore Famous Alumni\ud83d\udd25 VITEEE 2025 Preparation \u2764\ufe0f VITEEE Best Crash Course #shorts",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.823788"
+    },
+    {
+      "title": "Vellore Challenge #youtubeshorts #shortsfeed #food #challenge #comedy  #entertainment #shorts",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.823882"
+    },
+    {
+      "title": "Is VIT Vellore Worth it?\ud83d\ude31\ud83d\ude31#jee #vit #viteee #vitvellore #vellore #viteee2025 #velloreinstitute",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.823978"
+    },
+    {
+      "title": "ASMR Drinking Colorful Beverages Drinking Sound",
+      "query": "#drink",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.826509"
+    },
+    {
+      "title": "ASMR Drinking Colorful Beverages Drinking Sound",
+      "query": "#drink",
+      "fuzzy_score": 0.5,
+      "timestamp": "2025-11-09T13:59:51.826614"
+    },
+    {
+      "title": "Trying EVERY Indian Drink",
+      "query": "#drink",
+      "fuzzy_score": 0.62,
+      "timestamp": "2025-11-09T13:59:51.826711"
+    },
+    {
+      "title": "Pink drink at home\ud83d\udc95\ud83e\udd65#pinkdrink#pinkdrinkathome#starbucks#pinkdrinkrecipe#drinks#refresher #Recipe",
+      "query": "#drink",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.826809"
+    },
+    {
+      "title": "Pink drink at home\ud83d\udc95\ud83e\udd65#pinkdrink#pinkdrinkathome#starbucks#pinkdrinkrecipe#drinks#refresher #Recipe",
+      "query": "#drink",
+      "fuzzy_score": 0.629,
+      "timestamp": "2025-11-09T13:59:51.826908"
+    },
+    {
+      "title": "Favourite part of my day\ud83e\udd43#drink #cocktails #whiskey  #whisky  #smoky #classic #oldfashioned",
+      "query": "#drink",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.827007"
+    },
+    {
+      "title": "Favourite part of my day\ud83e\udd43#drink #cocktails #whiskey  #whisky  #smoky #classic #oldfashioned",
+      "query": "#drink",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.827162"
+    },
+    {
+      "title": "Favourite part of my day\ud83e\udd43#drink #cocktails #whiskey  #whisky  #smoky #classic #oldfashioned",
+      "query": "#drink",
+      "fuzzy_score": 0.328,
+      "timestamp": "2025-11-09T13:59:51.827266"
+    },
+    {
+      "title": "Blue Oasis \ud83e\ude75\ud83d\udc99 #drink #recipe #summerdrink #viralvideo #fyp #satisfyingvideo #shortsvideo #blue",
+      "query": "#drink",
+      "fuzzy_score": 0.5,
+      "timestamp": "2025-11-09T13:59:51.827366"
+    },
+    {
+      "title": "100 Pipers Full Bottle Challenge #whiskey #challenge #shorts #shortvideo #food",
+      "query": "#drink",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.827465"
+    },
+    {
+      "title": "\u20b92 DRINK FOR WEIGHT LOSS? #shorts #diyskincare #drink #weightloss #bellyfat #weightlosstips #diet",
+      "query": "#drink",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.827565"
+    },
+    {
+      "title": "Hajmola Drink\ud83d\ude32\ud83e\udd2b #recipe #shorts",
+      "query": "#drink",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.827663"
+    },
+    {
+      "title": "Hajmola Drink\ud83d\ude32\ud83e\udd2b #recipe #shorts",
+      "query": "#drink",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.827762"
+    },
+    {
+      "title": "Hajmola Drink\ud83d\ude32\ud83e\udd2b #recipe #shorts",
+      "query": "#drink",
+      "fuzzy_score": 0.5,
+      "timestamp": "2025-11-09T13:59:51.827861"
+    },
+    {
+      "title": "Horchata for Christmas time! #horchata #drinks",
+      "query": "#drink",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.827956"
+    },
+    {
+      "title": "\u201cSparkling Pomegranate Lime Mint Cooler \ud83c\udf79 | Refreshing ASMR Drink Recipe\u201d #shorts",
+      "query": "#drink",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.828051"
+    },
+    {
+      "title": "\u201cSparkling Pomegranate Lime Mint Cooler \ud83c\udf79 | Refreshing ASMR Drink Recipe\u201d #shorts",
+      "query": "#drink",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.828145"
+    },
+    {
+      "title": "Vellore Institute of Technology",
+      "query": "recall",
+      "fuzzy_score": 0.223,
+      "timestamp": "2025-11-09T13:59:51.829845"
+    },
+    {
+      "title": "Vellore Fort | Traditional | Behind the shoot ..@KaraiVisualPhotography",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.829947"
+    },
+    {
+      "title": "#youtube #shorts",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.830045"
+    },
+    {
+      "title": "Is VIT Vellore worth the Money Spent?",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.830141"
+    },
+    {
+      "title": "Most Hated College?? VIT Vellore Review in 1 Minute #vitvellore #collegereview",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.830240"
+    },
+    {
+      "title": "Is VIT Vellore Worth it?\ud83d\ude31\ud83d\ude31#jee #vit #viteee #vitvellore #vellore #viteee2025 #velloreinstitute",
+      "query": "recall",
+      "fuzzy_score": 0.193,
+      "timestamp": "2025-11-09T13:59:51.830339"
+    },
+    {
+      "title": "VIT Vellore Classroom | Morning schedule | VIT | #shorts",
+      "query": "recall",
+      "fuzzy_score": 0.0,
+      "timestamp": "2025-11-09T13:59:51.831984"
+    },
+    {
+      "title": "VIT Vellore Classroom | Morning schedule | VIT | #shorts",
+      "query": "recall",
+      "fuzzy_score": 0.818,
+      "timestamp": "2025-11-09T13:59:51.832094"
+    }
+  ]
+}

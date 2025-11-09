@@ -1,3 +1,52 @@
+from __future__ import annotations
+import numpy as np
+import pandas as pd
+
+def fuzzify_dwell_time(seconds: float) -> dict:
+    """
+    Convert dwell time (in seconds) into fuzzy membership degrees.
+    Returns dict: {'Low', 'Medium', 'High'}
+    """
+    x = seconds
+    low = max(0, min(1, (5 - x) / 5))           # fully low if ≤0, fades to 0 at 5s
+    medium = max(0, 1 - abs(x - 8) / 5)         # centered at 8s
+    high = max(0, min(1, (x - 8) / 7))          # rises after 8s
+    return {"Low": round(low, 2), "Medium": round(medium, 2), "High": round(high, 2)}
+
+def fuzzify_recency(hours_ago: float) -> dict:
+    """
+    Simple fuzzy mapping for freshness/recency.
+    """
+    x = hours_ago
+    fresh = max(0, min(1, (12 - x) / 12))       # newer = fresher
+    old = 1 - fresh
+    return {"Fresh": round(fresh, 2), "Old": round(old, 2)}
+
+def infer_interest(*,dwell_time: float, hours_ago: float) -> tuple[float, str]:
+    """
+    Apply fuzzy rules to infer overall interest level.
+    Returns (interest_score, explanation)
+    """
+    dwell = fuzzify_dwell_time(dwell_time)
+    recent = fuzzify_recency(hours_ago)
+
+    # Fuzzy rule base
+    # 1. Long dwell + fresh → very interested
+    # 2. Medium dwell + fresh → moderately interested
+    # 3. Low dwell + old → not interested
+    score = (
+        0.8 * dwell["High"] * recent["Fresh"]
+        + 0.5 * dwell["Medium"] * recent["Fresh"]
+        + 0.3 * dwell["Medium"] * recent["Old"]
+        + 0.1 * dwell["Low"] * recent["Old"]
+    )
+
+    explanation = (
+        f"Dwell={dwell}, Recency={recent} → Interest≈{round(score, 2)} "
+        f"({'High' if score>0.6 else 'Medium' if score>0.3 else 'Low'})"
+    )
+    return round(score, 2), explanation
+
 def tri(x, a, b, c):
     if x <= a or x >= c:
         return 0.0
